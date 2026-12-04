@@ -1,0 +1,28 @@
+name: GrupoB - transparencia validada
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  validate-and-publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.13'
+      - name: Validar contrato antes de publicar
+        run: python tools/validar_explicabilidad.py explicabilidad_datos/14_explicabilidad.json
+      - name: Preparar sitio estático
+        run: test -f explicabilidad.html && test -f explicabilidad_datos/14_explicabilidad.json
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5.0.0
+      - name: Subir artefacto Pages
+        uses: actions/upload-pages-artifact@v3.0.1
+        with:
+          path: .
+      - name: Publicar Pages
+        id: deployment
+        uses: actions/deploy-pages@v4.0.5

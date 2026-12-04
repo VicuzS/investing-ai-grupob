@@ -1,0 +1,20 @@
+modulo,activo,metrica,valor,veredicto
+M1,vol_SPY,AUC prueba,0.82084,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_QQQ,AUC prueba,0.759162,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLK,AUC prueba,0.680993,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLF,AUC prueba,0.759007,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLE,AUC prueba,0.853967,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLV,AUC prueba,0.783549,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLY,AUC prueba,0.751458,"con señal en la prueba (IC sobre 0,50)"
+M1,vol_XLP,AUC prueba,0.679607,"con señal en la prueba (IC sobre 0,50)"
+M2,volreg_SPY,mejora del MAE % sobre persistencia,16.413935,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_QQQ,mejora del MAE % sobre persistencia,8.618415,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_XLK,mejora del MAE % sobre persistencia,-0.849937,sin señal demostrada (el IC incluye 0)
+M2,volreg_XLF,mejora del MAE % sobre persistencia,-5.787358,sin señal demostrada (el IC incluye 0)
+M2,volreg_XLE,mejora del MAE % sobre persistencia,4.039313,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_XLV,mejora del MAE % sobre persistencia,13.214376,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_XLY,mejora del MAE % sobre persistencia,9.106714,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_XLP,mejora del MAE % sobre persistencia,2.070224,con señal frente a la persistencia (IC sobre 0)
+M2,volreg_BVN,mejora del MAE % sobre persistencia,9.00765,con señal frente a la persistencia (IC sobre 0)
+M3,0.2,Sharpe,1.3198725105507747,comparación de tope
+M3,0.4,Sharpe,1.3198725105507747,comparación de tope

@@ -1,0 +1,701 @@
+{
+  "corte": "2026-11-19",
+  "estado": "ÁMBAR",
+  "activos": [
+    {
+      "activo": "QQQ",
+      "estado": "VERDE",
+      "variables": [
+        {
+          "variable": "ret_1",
+          "psi_63": 0.2121,
+          "umbral_p90": 0.5721,
+          "umbral_p95": 0.8469,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_5",
+          "psi_63": 0.4069,
+          "umbral_p90": 1.1047,
+          "umbral_p95": 1.1892,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_22",
+          "psi_63": 0.484,
+          "umbral_p90": 2.66,
+          "umbral_p95": 3.2885,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_5",
+          "psi_63": 0.5157,
+          "umbral_p90": 1.8157,
+          "umbral_p95": 3.4349,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_22",
+          "psi_63": 2.3097,
+          "umbral_p90": 4.8352,
+          "umbral_p95": 5.2174,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_66",
+          "psi_63": 5.6975,
+          "umbral_p90": 6.2752,
+          "umbral_p95": 6.8105,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vix",
+          "psi_63": 2.5506,
+          "umbral_p90": 5.9255,
+          "umbral_p95": 6.8195,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_vix",
+          "psi_63": 0.1624,
+          "umbral_p90": 0.8852,
+          "umbral_p95": 0.9615,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "parkinson",
+          "psi_63": 1.0003,
+          "umbral_p90": 4.1375,
+          "umbral_p95": 4.3275,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "dist_sma50",
+          "psi_63": 1.1936,
+          "umbral_p90": 3.903,
+          "umbral_p95": 4.0678,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "rango_22",
+          "psi_63": 0.6425,
+          "umbral_p90": 1.5917,
+          "umbral_p95": 1.8349,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_volumen",
+          "psi_63": 0.3035,
+          "umbral_p90": 0.3438,
+          "umbral_p95": 0.5233,
+          "alarma_p90": false,
+          "alarma_p95": false
+        }
+      ],
+      "trimestres": [
+        {
+          "trimestre": "2022Q2",
+          "sesiones": 37,
+          "habilidad_brier": 0.9771,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2022Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.8431,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2022Q4",
+          "sesiones": 63,
+          "habilidad_brier": 0.8047,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q1",
+          "sesiones": 62,
+          "habilidad_brier": 0.1752,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q2",
+          "sesiones": 62,
+          "habilidad_brier": -1.7008,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q3",
+          "sesiones": 63,
+          "habilidad_brier": 0.118,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q4",
+          "sesiones": 63,
+          "habilidad_brier": -0.0258,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q1",
+          "sesiones": 61,
+          "habilidad_brier": 0.4782,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q2",
+          "sesiones": 63,
+          "habilidad_brier": -0.0435,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q3",
+          "sesiones": 64,
+          "habilidad_brier": -0.0351,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q4",
+          "sesiones": 64,
+          "habilidad_brier": -0.3411,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q1",
+          "sesiones": 60,
+          "habilidad_brier": 0.4071,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q2",
+          "sesiones": 62,
+          "habilidad_brier": 0.4871,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.644,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q4",
+          "sesiones": 64,
+          "habilidad_brier": -0.2704,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q1",
+          "sesiones": 61,
+          "habilidad_brier": 0.0986,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q2",
+          "sesiones": 62,
+          "habilidad_brier": 0.1416,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.0191,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        }
+      ],
+      "regla": "p90 calibrado en entrenamiento; retraso de etiquetas 22 sesiones"
+    },
+    {
+      "activo": "XLK",
+      "estado": "ÁMBAR",
+      "variables": [
+        {
+          "variable": "ret_1",
+          "psi_63": 0.3352,
+          "umbral_p90": 0.8075,
+          "umbral_p95": 0.8272,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_5",
+          "psi_63": 0.4606,
+          "umbral_p90": 1.1023,
+          "umbral_p95": 1.2638,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_22",
+          "psi_63": 0.5095,
+          "umbral_p90": 3.3463,
+          "umbral_p95": 3.5765,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_5",
+          "psi_63": 1.1392,
+          "umbral_p90": 2.4086,
+          "umbral_p95": 3.4815,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_22",
+          "psi_63": 4.7325,
+          "umbral_p90": 4.9045,
+          "umbral_p95": 5.8666,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_66",
+          "psi_63": 6.8489,
+          "umbral_p90": 7.0188,
+          "umbral_p95": 7.2371,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vix",
+          "psi_63": 2.5506,
+          "umbral_p90": 5.9255,
+          "umbral_p95": 6.8195,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_vix",
+          "psi_63": 0.1624,
+          "umbral_p90": 0.8852,
+          "umbral_p95": 0.9615,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "parkinson",
+          "psi_63": 2.5765,
+          "umbral_p90": 3.2817,
+          "umbral_p95": 4.3,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "dist_sma50",
+          "psi_63": 0.9743,
+          "umbral_p90": 4.1251,
+          "umbral_p95": 4.2565,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "rango_22",
+          "psi_63": 0.3518,
+          "umbral_p90": 1.5138,
+          "umbral_p95": 1.8007,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_volumen",
+          "psi_63": 1.0661,
+          "umbral_p90": 0.342,
+          "umbral_p95": 0.4674,
+          "alarma_p90": true,
+          "alarma_p95": true
+        }
+      ],
+      "trimestres": [
+        {
+          "trimestre": "2022Q2",
+          "sesiones": 37,
+          "habilidad_brier": 0.9792,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2022Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.8228,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2022Q4",
+          "sesiones": 63,
+          "habilidad_brier": 0.9328,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2023Q1",
+          "sesiones": 62,
+          "habilidad_brier": 0.1078,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2023Q2",
+          "sesiones": 62,
+          "habilidad_brier": -0.98,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2023Q3",
+          "sesiones": 63,
+          "habilidad_brier": -0.1891,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2023Q4",
+          "sesiones": 63,
+          "habilidad_brier": -0.8348,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2024Q1",
+          "sesiones": 61,
+          "habilidad_brier": 0.1592,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2024Q2",
+          "sesiones": 63,
+          "habilidad_brier": 0.1815,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2024Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.4512,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2024Q4",
+          "sesiones": 64,
+          "habilidad_brier": -0.2065,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2025Q1",
+          "sesiones": 60,
+          "habilidad_brier": 0.301,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2025Q2",
+          "sesiones": 62,
+          "habilidad_brier": 0.3893,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2025Q3",
+          "sesiones": 64,
+          "habilidad_brier": -0.0613,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2025Q4",
+          "sesiones": 64,
+          "habilidad_brier": 0.5386,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2026Q1",
+          "sesiones": 61,
+          "habilidad_brier": 0.3391,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2026Q2",
+          "sesiones": 62,
+          "habilidad_brier": 0.6501,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        },
+        {
+          "trimestre": "2026Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.1278,
+          "alarmas_p90": 1,
+          "alarmas_p95": 1
+        }
+      ],
+      "regla": "p90 calibrado en entrenamiento; retraso de etiquetas 22 sesiones"
+    },
+    {
+      "activo": "XLE",
+      "estado": "VERDE",
+      "variables": [
+        {
+          "variable": "ret_1",
+          "psi_63": 0.3094,
+          "umbral_p90": 1.047,
+          "umbral_p95": 1.313,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_5",
+          "psi_63": 0.1627,
+          "umbral_p90": 1.6138,
+          "umbral_p95": 1.7043,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "ret_22",
+          "psi_63": 0.3933,
+          "umbral_p90": 3.9105,
+          "umbral_p95": 4.025,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_5",
+          "psi_63": 0.966,
+          "umbral_p90": 3.4906,
+          "umbral_p95": 3.5989,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_22",
+          "psi_63": 3.7399,
+          "umbral_p90": 6.1066,
+          "umbral_p95": 6.8425,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vol_66",
+          "psi_63": 6.8448,
+          "umbral_p90": 7.2455,
+          "umbral_p95": 7.4791,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "vix",
+          "psi_63": 2.5506,
+          "umbral_p90": 5.9255,
+          "umbral_p95": 6.8195,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_vix",
+          "psi_63": 0.1624,
+          "umbral_p90": 0.8852,
+          "umbral_p95": 0.9615,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "parkinson",
+          "psi_63": 2.5094,
+          "umbral_p90": 4.3824,
+          "umbral_p95": 5.8528,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "dist_sma50",
+          "psi_63": 1.2238,
+          "umbral_p90": 5.0547,
+          "umbral_p95": 5.1923,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "rango_22",
+          "psi_63": 0.102,
+          "umbral_p90": 2.254,
+          "umbral_p95": 2.6627,
+          "alarma_p90": false,
+          "alarma_p95": false
+        },
+        {
+          "variable": "d_volumen",
+          "psi_63": 0.2046,
+          "umbral_p90": 0.285,
+          "umbral_p95": 0.4805,
+          "alarma_p90": false,
+          "alarma_p95": false
+        }
+      ],
+      "trimestres": [
+        {
+          "trimestre": "2022Q2",
+          "sesiones": 37,
+          "habilidad_brier": 0.9271,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2022Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.841,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2022Q4",
+          "sesiones": 63,
+          "habilidad_brier": 0.6287,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q1",
+          "sesiones": 62,
+          "habilidad_brier": 0.2414,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q2",
+          "sesiones": 62,
+          "habilidad_brier": -2.1426,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q3",
+          "sesiones": 63,
+          "habilidad_brier": 0.9453,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2023Q4",
+          "sesiones": 63,
+          "habilidad_brier": 0.1294,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q1",
+          "sesiones": 61,
+          "habilidad_brier": 0.9313,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q2",
+          "sesiones": 63,
+          "habilidad_brier": 0.7977,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.8602,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2024Q4",
+          "sesiones": 64,
+          "habilidad_brier": 0.6447,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q1",
+          "sesiones": 60,
+          "habilidad_brier": -0.0498,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q2",
+          "sesiones": 62,
+          "habilidad_brier": -1.3502,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.9518,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2025Q4",
+          "sesiones": 64,
+          "habilidad_brier": 0.6948,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q1",
+          "sesiones": 61,
+          "habilidad_brier": -0.0141,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q2",
+          "sesiones": 62,
+          "habilidad_brier": -0.5764,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        },
+        {
+          "trimestre": "2026Q3",
+          "sesiones": 64,
+          "habilidad_brier": 0.3949,
+          "alarmas_p90": 0,
+          "alarmas_p95": 0
+        }
+      ],
+      "regla": "p90 calibrado en entrenamiento; retraso de etiquetas 22 sesiones"
+    }
+  ],
+  "regla": "p90 calibrado solo en entrenamiento; ROJO >=3 variables, ÁMBAR 1-2, VERDE 0",
+  "retraso_etiquetas": 22
+}
